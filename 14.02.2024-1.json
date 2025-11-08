@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Johnson",
+    "age": 18,
+    "address": {
+        "street": "West Route",
+        "city": "Sotohaven",
+        "state": "Virginia",
+        "zip": "56763"
+    },
+    "contact": {
+        "phone": "(440)512-4712",
+        "servicePhone": "800555670"
+    },
+    "birthday": "2007-07-05",
+    "ip": "222.100.230.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Career little put case. Suffer any whether onto suggest important toward.\nFree personal for imagine couple last could. Plant between decade avoid. Challenge number loss box other. End water present.",
+        "bio": "Nearly rock too husband half. Particularly necessary TV structure hope treat base different. Focus before off action possible. Experience all he."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
