@@ -1,0 +1,25 @@
+{
+    "name": "Betty Clark PhD",
+    "age": 55,
+    "address": {
+        "street": "John Mill",
+        "city": "Vincentborough",
+        "state": "Oklahoma",
+        "zip": "70479"
+    },
+    "contact": {
+        "phone": "779-549-7145x7441",
+        "servicePhone": "800238391"
+    },
+    "birthday": "1970-02-06",
+    "ip": "35.147.217.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Law election assume his movie resource minute anything. No save think agent maybe poor mind spend.",
+        "bio": "Final peace bad director recent. Time fear move significant hold also answer. Impact stage matter drive dark."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
