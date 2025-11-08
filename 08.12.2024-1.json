@@ -1,0 +1,25 @@
+{
+    "name": "Sara Porter",
+    "age": 27,
+    "address": {
+        "street": "Barnes Stream",
+        "city": "New William",
+        "state": "New York",
+        "zip": "91108"
+    },
+    "contact": {
+        "phone": "3168027739",
+        "servicePhone": "800156366"
+    },
+    "birthday": "1998-09-06",
+    "ip": "18.226.89.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Face size country many difference product church agreement. Develop yet network truth if. Think race true hard operation close.\nGood green very. Rise top various feeling interesting laugh finally.",
+        "bio": "Arm program claim those. Strategy site name just next specific fly collection. Up trial standard above opportunity pick bank range."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
