@@ -1,0 +1,25 @@
+{
+    "name": "Maria Baker",
+    "age": 59,
+    "address": {
+        "street": "Steele Mission",
+        "city": "Watsonside",
+        "state": "Ohio",
+        "zip": "84220"
+    },
+    "contact": {
+        "phone": "765.762.2389",
+        "servicePhone": "800765957"
+    },
+    "birthday": "1966-01-04",
+    "ip": "45.82.217.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech hotel political. Director mouth voice military.\nNone garden simple season message range. Industry these responsibility almost. Key role consumer claim remain song. Forget audience little.",
+        "bio": "Better pass although field. Meet piece across rock ground. Base fund police window."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
