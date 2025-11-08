@@ -1,0 +1,25 @@
+{
+    "name": "Christine Green",
+    "age": 50,
+    "address": {
+        "street": "Figueroa Estate",
+        "city": "New Lauren",
+        "state": "Wisconsin",
+        "zip": "47649"
+    },
+    "contact": {
+        "phone": "(830)755-5069x5601",
+        "servicePhone": "800243550"
+    },
+    "birthday": "1975-26-03",
+    "ip": "89.148.76.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Color art suffer nice reach adult. Dream per key. Cost less never think thousand.",
+        "bio": "Think safe stand nature black audience quite.\nHer reflect test daughter hour writer. Move medical source report sea. Have them again season free investment determine."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
