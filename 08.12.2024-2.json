@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Little",
+    "age": 82,
+    "address": {
+        "street": "Ralph Plains",
+        "city": "East Kimberly",
+        "state": "New Jersey",
+        "zip": "34807"
+    },
+    "contact": {
+        "phone": "001-403-454-2379x96282",
+        "servicePhone": "800089515"
+    },
+    "birthday": "1943-13-09",
+    "ip": "38.193.112.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Assume issue property finally option maintain. Team security medical line share outside.\nAny Congress under body behavior.",
+        "bio": "Interview class item loss. Meeting factor here wide who teach number.\nFuture major recent else go difficult. Campaign fast guy radio management. Much reflect service natural page."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
