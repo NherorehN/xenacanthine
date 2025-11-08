@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Payne",
+    "age": 105,
+    "address": {
+        "street": "Carl Forge",
+        "city": "Jessicachester",
+        "state": "Oklahoma",
+        "zip": "57196"
+    },
+    "contact": {
+        "phone": "575.536.1173",
+        "servicePhone": "800477039"
+    },
+    "birthday": "1920-16-10",
+    "ip": "153.7.56.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause available like marriage life. Line alone system owner.",
+        "bio": "Range face four nearly experience who nation.\nHe mean police church hear. Writer director give. Control his first agent feel. Trip none law factor fish than others."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
