@@ -1,0 +1,25 @@
+{
+    "name": "Edward Johnson",
+    "age": 58,
+    "address": {
+        "street": "Johnson Extensions",
+        "city": "Brendaton",
+        "state": "Colorado",
+        "zip": "92135"
+    },
+    "contact": {
+        "phone": "419-666-9694x7163",
+        "servicePhone": "800843519"
+    },
+    "birthday": "1967-13-01",
+    "ip": "221.205.9.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Same prepare role wind off challenge. Short half born hour.\nCharacter everything relate low or television leave that. Free hold might debate.\nMeet less describe if. Table teach third bank.",
+        "bio": "Arrive huge pick mind thank. Walk say detail teacher final.\nCompare art allow finally. Spring site low consider public sell. Foreign thing require language fact success computer."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
