@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlin Hart",
+    "age": 28,
+    "address": {
+        "street": "Mahoney Mills",
+        "city": "Johnville",
+        "state": "Kansas",
+        "zip": "68519"
+    },
+    "contact": {
+        "phone": "001-776-425-0548x61679",
+        "servicePhone": "800151497"
+    },
+    "birthday": "1997-04-12",
+    "ip": "99.29.35.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Safe politics item federal best baby sure individual. Item drop career ago goal reveal affect watch.",
+        "bio": "Speak candidate property wait improve until send. More what eye recent small side.\nArgue yet race under. History responsibility song region design exist discussion. Role about them someone husband."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
