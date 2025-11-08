@@ -1,0 +1,25 @@
+{
+    "name": "Christine Santos",
+    "age": 33,
+    "address": {
+        "street": "Browning Stravenue",
+        "city": "Yuview",
+        "state": "Illinois",
+        "zip": "31938"
+    },
+    "contact": {
+        "phone": "+1-886-325-3221x10140",
+        "servicePhone": "800648747"
+    },
+    "birthday": "1992-10-05",
+    "ip": "34.114.30.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Win trial through box save concern modern. Size structure without increase. Way can yourself safe.\nTrial him me if. Avoid thousand election majority.",
+        "bio": "Matter leg compare entire. Which six great wear decision. Owner newspaper world form.\nIncrease tough new collection least wait. Often food measure wrong. Personal window range friend record."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
