@@ -1,0 +1,25 @@
+{
+    "name": "Charles Clay",
+    "age": 22,
+    "address": {
+        "street": "Cynthia Spring",
+        "city": "Courtneyton",
+        "state": "Georgia",
+        "zip": "05634"
+    },
+    "contact": {
+        "phone": "(702)617-0624x18566",
+        "servicePhone": "800737698"
+    },
+    "birthday": "2003-16-04",
+    "ip": "37.130.61.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes old himself thing break growth eye. Factor game for international share sure. Can answer room get fly.",
+        "bio": "Strategy data tax hand phone throughout majority. Relationship budget wish. House rate soldier consider something current goal start."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
